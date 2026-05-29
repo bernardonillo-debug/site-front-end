@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Carros</title>
+    <!-- Link para o arquivo CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Catálogo de Carros & Montadoras</h1>
+        <p>Explore as principais marcas e descubra a ficha técnica dos modelos</p>
+    </header>
+
+    <div class="container">
+        <div class="filters">
+            <label for="brand-filter"><strong>Filtrar por Marca: </strong></label>
+            <select id="brand-filter" onchange="filterCars()">
+                <option value="todas">Todas as Marcas</option>
+                <option value="chevrolet">Chevrolet</option>
+                <option value="volkswagen">Volkswagen</option>
+                <option value="fiat">Fiat</option>
+            </select>
+        </div>
+
+        <div class="car-grid" id="car-container">
+            <!-- Os cards serão inseridos dinamicamente via JavaScript -->
+        </div>
+    </div>
+
+    <!-- Link para o arquivo JavaScript externo -->
+    <script src="script.js"></script>
+</body>
+</html>
